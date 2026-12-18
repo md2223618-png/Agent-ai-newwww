@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AGENT AI</string>
+    <string name="accessibility_service_description">Allows AGENT AI to read visible screen elements, take on-demand screen snapshots when asked, and execute taps, scrolling, typing, and navigation actions on your command.</string>
+    <string name="accessibility_service_label">AGENT AI Screen Control</string>
+    <string name="channel_wake_word">Wake Word Listener</string>
+    <string name="channel_overlay">Floating Companion &amp; Edge Glow</string>
+    <string name="channel_screen_share">Screen Vision Capture</string>
+</resources>

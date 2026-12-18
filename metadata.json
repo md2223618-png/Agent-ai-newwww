@@ -1,0 +1,6 @@
+{
+  "name": "AGENT AI",
+  "description": "Personal AI assistant with Gemini models, live voice & video calls, screen vision, accessibility automation, floating companion overlay, edge glow, and customizable moods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
